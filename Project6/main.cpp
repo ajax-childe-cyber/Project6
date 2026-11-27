@@ -53,6 +53,6 @@ int main()
         return 1;
     }
 
-    std::wcout << L"Результат: " << func[choice](20, 5) << L"\n\n";
+    std::wcout << L"Результат: " << func[choice](42, 5) << L"\n\n";
     return 0;
 }
